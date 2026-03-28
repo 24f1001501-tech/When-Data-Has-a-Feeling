@@ -1,0 +1,7 @@
+{
+  "prompt": "A minimalist, cinematic data-driven illustration of climate change. On the left, a विशाल matte-black carbon block (representing cumulative CO2 emissions) rises vertically from a cold ocean, heavy and geometric. From its upper edge, a thick, sagging strand of ice stretches rightward, thinning and dripping as it connects to a fragmented iceberg. The iceberg is visibly smaller in volume than the block and shows distinct horizontal stratified layers, each layer partially melted and eroded, implying time progression. The proportions must feel physically meaningful: the carbon block dominates mass and height, while the iceberg has lost a significant fraction of its original volume. No text, no labels, no graphs. Use asymmetrical composition with large negative space on the right. Muted color palette, cold blues and greys, soft fog, realistic water reflections, high detail, editorial magazine style, emotionally restrained but heavy.",
+  "model": "DALL·E 3",
+  "dataset_name": "NASA Global Climate Change – Arctic Sea Ice Extent (1979–present)",
+  "dataset_url": "https://climate.nasa.gov/vital-signs/arctic-sea-ice/",
+  "insight": "The rapid accumulation of carbon emissions corresponds to a proportional and irreversible loss in Arctic sea ice volume over time."
+}
